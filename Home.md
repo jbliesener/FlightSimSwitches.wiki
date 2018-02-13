@@ -1,13 +1,13 @@
-# Welcome Cockpit Builders
+# Welcome, Cockpit Builders
 
-Anyone who already tried to build a Flight Simulator Cockpit with [X-Plane](https://www.x-plane.com) 
-probably  went through some kind of trouble when handling physical switches that should trigger 
+Anyone who already tried to build a Flight Simulator Cockpit with [X-Plane](https://www.x-plane.com)
+probably  went through some kind of trouble when handling physical switches that should trigger
 actions in X-Plane.
 
-In terms of hardware, the [Teensy](https://www.pjrc.com) microcontroller is a high 
-performance substitute for [Arduino](https://www.arduino.cc) systems. Furthermore, 
-it comes with a native programming interface for X-Plane]. The Teensy interface is 
-very easy to use, please check the original documentation at 
+In terms of hardware, the [Teensy](https://www.pjrc.com) microcontroller is a high
+performance substitute for [Arduino](https://www.arduino.cc) systems. Furthermore,
+it comes with a native programming interface for X-Plane]. The Teensy interface is
+very easy to use, please check the original documentation at
 https://www.pjrc.com/teensy/td_flightsim.html.
 
 However, even with the intuitive Teensy programming model, correctly handling
@@ -15,7 +15,7 @@ cockpit switches in X-Plane is not as easy as it seems. Having built some
 cockpits, and helped to build on others, I've learned a number of things that
 should be observed:
 
-* Hardware switches must be debounced to work correctly. See 
+* Hardware switches must be debounced to work correctly. See
   https://www.allaboutcircuits.com/technical-articles/switch-bounce-how-to-deal-with-it/
 * X-Plane can be controlled through commands or through datarefs. **The most
   common error made is trying to write to a dataref, when X-Plane actually
