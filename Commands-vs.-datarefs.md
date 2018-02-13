@@ -29,7 +29,7 @@ So, the switch dataref actually is a **consequence** of the command handler,
 but it does not execute any specific action that would change a system state
 in your aircraft.
 
-You may have noticed the many **may**'s and **could**'s in this paragraph. That
+You may have noticed the many **may**'s and **could**'s in this section. That
 is because every aircraft in X-Plane handles these issues differently. datarefs
 can be *read/write* or *read only*, so you **may** be able to write to them or
 not. Some aircrafts, like the IXEG 737-300 can actually be controlled by Writing
